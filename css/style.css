@@ -1,0 +1,36 @@
+/* .header{
+    background-image:url(../images/background.webp) ;
+    background-position: center;
+} */
+h1{
+    font-size: 80px;
+}
+.product-title{
+    width: 100%;
+    /* position: relative; */
+    margin-bottom: 30px;
+}
+/* .product-title::after{
+    content: " ";
+    width: 20%;
+    height: 20%;
+    background-color: #09c;
+    position: absolute;
+    top: 45%;
+    right: 20%;
+}
+.product-title::before{
+    content: " ";
+    width: 20%;
+    height: 20%;
+    background-color: #09c;
+    position: absolute;
+    top: 45%;
+    left: 20%;
+} */
+.col-md-3 .item img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+

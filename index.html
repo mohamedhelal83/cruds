@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.3/dist/sweetalert2.min.css"rel="stylesheet"/>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <title>store-Crud</title>
+  </head>
+  <body>
+    <div class="header">
+      <h1 class="text-center pb-3 text-info">Store Mangment System</h1>     
+      <div class="d-flex justify-content-center text-info">
+        <p>Our Market Says :</p>
+        <p class="d-flex flex-wrap" id="say"></p>
+      </div>
+      <h2 class="product-title text-center">Product Details</h2>
+      
+         <button class="btn btn-success px-3 mx-auto d-block" id="lang-en">English</button>
+      <button class="btn btn-warning px-4 my-3 mx-auto d-block" id="lang-ar">عربي</button>
+      <div id="main-inputs" class="container py-5">
+        <div class="form-floating mb-3">
+          <input
+            oninput="validateForm(this)"
+            type="text"
+            class="form-control"
+            id="productName"
+            placeholder="name@example.com"
+          />
+          <div class="alert alert-danger my-1 py-2 d-none">
+            <p>   "Enter a product name that starts with a letter, can have letters and spaces, and may end with up to 3 numbers."</p>
+         </div>
+          <label for="productName">Product Name</label>
+        </div>
+        <div class="form-floating mb-3">
+          <input
+            oninput="validateForm(this)"
+            type="number"
+            class="form-control"
+            id="productPrice"
+            placeholder="name@example.com"
+          />
+          <div class="alert alert-danger my-1 py-2 d-none">
+              <p>"Enter a price between 100 EGY and 100,000 EGY."</p>
+          </div>
+          <label for="productPrice">Product Price</label>
+        </div>
+        <div class="form-floating mb-3">
+          <input
+            oninput="validateForm(this)"
+            type="text"
+            class="form-control"
+            id="productCategory"
+            placeholder="name@example.com"
+          />
+          <div class="alert alert-danger my-1 py-2 d-none">
+        
+            <p>"Enter a category: TV, Mobile, Screen, or Laptop."</p>
+          </div>
+          <label for="productCategory">Product Category</label>
+        </div>
+        <div class="form-floating mb-3">
+          <textarea
+            oninput="validateForm(this)"
+            type="text"
+            class="form-control rounded-0"
+            id="productDescription"
+            placeholder="name@example.com"
+          ></textarea>
+          <div class="alert alert-danger my-1 py-2 d-none">
+             <p>"Enter a description between 3 and 20 characters."</p>
+          </div>
+          <label for="productDescription">Product Description</label>
+        </div>
+        <div class="form-floating mb-5">
+          <input
+          onchange="validateForm(this)"
+            type="file"
+            class="form-control"
+            id="productImage"
+            placeholder="name@example.com"
+          />
+           <div class="alert alert-danger my-1 py-2 d-none">
+              <p>"Upload an image file (JPG, JPEG, or PNG)."</p>
+           </div>
+          <label for="productImage">Product Image</label>
+        </div>
+        <button
+          id="addBtn"
+          onclick="addProduct()"
+          class="btn btn-info text-white fs-3 w-50 mx-auto d-block my-3 p-2"
+        >
+          Add Product
+        </button>
+        <button
+          id="updateBtn"
+          onclick="updateProduct()"
+          class="d-none btn btn-warning text-white fs-3 w-50 mx-auto d-block my-3 p-2"
+        >
+          Update Product
+        </button>
+      </div>
+    </div>
+    <input
+      id="searchInput"
+      oninput="searchProduct()"
+      class="w-50 mx-auto py-3 form-control"
+      type="text"
+      placeholder="search with name........"
+    />
+    <div class="container py-4">
+      <div id="rowData"
+       class="row  d-flex flex-wrap justify-content-center"></div>
+    </div>
+        <footer class="footer-section mt-4 pt-4">
+       <p class="text-center bg-black text-white-50 mt-5 py-4 mb-0">
+        Copy Right 2025 © By Mohammed Helal All Rights Reserved  >>>>>>>>>
+        <span>Telephone : 01156037472</span>
+      </p>
+        
+      </footer>
+    <script src="
+https://cdn.jsdelivr.net/npm/sweetalert2@11.26.3/dist/sweetalert2.all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/translation.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
